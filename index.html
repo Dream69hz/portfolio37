@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bilal, front-end developer</title>
+<meta name="claude:search" content="Bilal's front-end developer portfolio in an elegant red and white editorial style. Visitors read about him and his skills, open project entries and find contact links, with animated text and scroll effects.">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fff;--ink:#1d1214;--muted:#6b585b;--red:#c1121f;--rule:#ecd5d7;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#1a0d0f;--ink:#fff;--muted:#cdb6b9;--red:#ff6670;--rule:#4a272c;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#1a0d0f;--ink:#fff;--muted:#cdb6b9;--red:#ff6670;--rule:#4a272c;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.05rem/1.65 "Instrument Sans",system-ui,sans-serif}
+.wrap{max-width:68rem;margin:auto;padding:0 clamp(1.25rem,5vw,3rem)}
+#bar{position:fixed;top:0;left:0;right:0;padding-top:env(safe-area-inset-top,0px)}
+#bar i{display:block;height:4px;background:var(--red);transform-origin:left;transform:scaleX(0)}
+a{color:var(--red);text-underline-offset:.2em}
+:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+nav{display:flex;justify-content:flex-end;gap:2rem;padding:1.5rem 0}
+h1,h2,summary,.lead{font-family:Newsreader,Georgia,serif;font-weight:300}
+h1{font-size:clamp(5rem,22vw,15rem);line-height:.9;letter-spacing:-.035em;margin:2rem 0 1rem;color:var(--red);overflow:hidden;padding-bottom:.08em}
+h1 span{display:inline-block;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{transform:translateY(110%)}}
+.lead{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.35;margin:0 0 5rem;min-height:2.8em}
+#typed{border-right:2px solid var(--red)}
+section{display:grid;grid-template-columns:1fr 2.4fr;gap:2rem;border-top:1px solid var(--red);padding:2rem 0 5rem}
+.hide{opacity:0;transform:translateY(40px)}
+section{transition:opacity .8s,transform .8s}
+h2{font-size:2rem;margin:0}
+h3{font-size:1.05rem;margin:1.5rem 0 .25rem}
+p{margin:0 0 1rem;max-width:62ch}
+ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.5rem}
+li{border:1px solid var(--rule);padding:.35rem .8rem;transition:.25s}
+li:hover{background:var(--red);color:var(--paper);transform:translateY(-3px)}
+details{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;font-size:clamp(1.8rem,4vw,2.8rem);padding:1rem 0;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--red);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+summary::-webkit-details-marker{display:none}
+details[open] div{animation:drop .4s both;padding-bottom:1rem}
+@keyframes drop{from{opacity:0;transform:translateY(-12px)}}
+.mail{font:300 clamp(1.4rem,4.5vw,2.8rem)/1.3 Newsreader,Georgia,serif;overflow-wrap:anywhere}
+@media(max-width:40rem){section{grid-template-columns:1fr;gap:1.25rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="bar"><i></i></div>
+<div class="wrap">
+<nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<header>
+<h1 aria-label="Bilal"><span>B</span><span>i</span><span>l</span><span>a</span><span>l</span></h1>
+<p class="lead"><span id="typed">Front-end developer in Tit Mellil, Casablanca, Morocco.</span></p>
+</header>
+<main>
+<section id="about"><h2>About me</h2><div>
+<p>Hi, I’m Bilal, a first-year Digital Development student at OFPPT in Morocco, passionate about web development and technology. I’m currently learning HTML, CSS, JavaScript and Python while building projects to improve my skills and turn creative ideas into real digital experiences.</p>
+<p>My goal is to become a skilled web developer, create modern and responsive websites, and help businesses build a strong online presence. I’m always eager to learn, experiment with new technologies and take on new challenges.</p>
+</div></section>
+<section id="skills"><h2>My skills</h2><div>
+<h3>Front-end development</h3><ul><li>HTML5</li><li>CSS3</li><li>JavaScript (learning)</li><li>Bootstrap (learning)</li></ul>
+<h3>Programming</h3><ul><li>Python basics</li><li>Algorithms</li></ul>
+<h3>Tools and technologies</h3><ul><li>Visual Studio Code</li><li>Git and GitHub (learning)</li><li>Cloudflare</li></ul>
+<h3>Soft skills</h3><ul><li>Problem-solving</li><li>Continuous learning</li><li>Creativity</li><li>Adaptability</li><li>Attention to detail</li></ul>
+</div></section>
+<section id="projects"><h2>Projects</h2><div>
+<details open><summary>My portfolio</summary><div><p>This website: a responsive, animated page presenting my skills and contact details, made with HTML, CSS and JavaScript.</p></div></details>
+<details><summary>Project two</summary><div><p>Coming soon.</p></div></details>
+<details><summary>Project three</summary><div><p>Coming soon.</p></div></details>
+</div></section>
+<section id="contact"><h2>Contact</h2><div>
+<p><a class="mail" href="mailto:bilalhall2003@gmail.com">bilalhall2003@gmail.com</a></p>
+<p><a href="tel:+212675612643">+212 675 612 643</a></p>
+<p><a href="https://github.com/Dream69hz" target="_blank" rel="noopener">GitHub</a></p>
+<p><a href="https://www.linkedin.com/in/bilal-h-b48a9b457/" target="_blank" rel="noopener">LinkedIn</a></p>
+</div></section>
+</main>
+</div>
+<script>
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('h1 span').forEach((s, i) => s.style.animationDelay = i * 0.1 + 's');
+const bar = document.querySelector('#bar i');
+addEventListener('scroll', () => {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+}, { passive: true });
+if (!calm) {
+  const el = document.getElementById('typed'), text = el.textContent;
+  let n = 0;
+  el.textContent = '';
+  const type = () => { el.textContent = text.slice(0, ++n); if (n < text.length) setTimeout(type, 40); };
+  setTimeout(type, 700);
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.remove('hide'); io.unobserve(e.target); }
+    }), { threshold: 0.08 });
+    document.querySelectorAll('section').forEach(s => { s.classList.add('hide'); io.observe(s); });
+  }
+}
+</script>
+</body>
+</html>
